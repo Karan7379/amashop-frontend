@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shop by category at AmaShop." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+    <title>AmaShop - Category Products</title>
+  </head>
+  <body>
+    <!-- Top Header -->
+    <header>
+      <a href="./index.html" class="logo">Ama<span>Shop</span></a>
+      
+      <div class="nav-actions" style="margin-left: auto;">
+        <div class="nav-item" id="loginBtn" style="cursor: pointer;">
+          <span class="line-1" id="loginStatusLine">Hello, sign in</span>
+          <span class="line-2">Account & Lists</span>
+        </div>
+        <div class="nav-item">
+          <span class="line-1">Returns</span>
+          <span class="line-2">& Orders</span>
+        </div>
+        <a href="./cart.html" class="cart" style="text-decoration: none;">
+          <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Sub Header -->
+    <nav class="sub-nav">
+      <a href="./index.html" style="font-weight:bold;">☰ All</a>
+      <a href="./index.html">Today's Deals</a>
+      <a href="./index.html">Customer Service</a>
+      <a href="./index.html">Registry</a>
+      <a href="./index.html">Gift Cards</a>
+      <a href="./index.html">Sell</a>
+    </nav>
+
+    <!-- Main Content Grid -->
+    <main style="margin-top: 40px; padding: 0 20px; max-width: 1400px; margin-inline: auto;">
+      <h1 id="categoryTitle" style="margin-bottom: 30px; font-size: 2.2rem; display: flex; align-items: center; gap: 15px;">Shop Dept</h1>
+      <div id="productList" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px;">
+        <p>Loading products...</p>
+      </div>
+    </main>
+
+    <div id="toast-container" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000; display: flex; flex-direction: column; gap: 10px;"></div>
+
+    <script type="module" src="./category.js"></script>
+  </body>
+</html>
